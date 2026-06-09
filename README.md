@@ -27,51 +27,37 @@
 - ⚡ Interactive Web Projects
 - 🧠 Clean Code & Creative Thinking
 
+Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Anant Prakash
+======================================================================================================================================
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://github.com/yesap4">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=yesap4&cache_seconds=7200&layout=compact&theme=merko&border_radius=10" alt="yesap4's GitHub Stats" />
-  </a>
-  <img src="https://streak-stats.demolab.com/?user=yesap4&theme=merko&hide_border=true&cache_seconds=86400" alt="yesap4's GitHub Streak" width="49%" />
-</p>
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=yesap4&theme=merko&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Anant Prakash's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=yesap4&theme=merko&radius=10" alt="yesap4's Activity Graph" />
-</p>
-<p align="center">
-  <img src="/3d-city.gif" alt="3D City View Preview" width="100%" />
-</p>
+Student Web Developer
+---------------------
 
+Passionate Web Developer and Programmer who enjoys turning ideas into real-world projects through code. My journey in technology is driven by curiosity, continuous learning, and hands-on project building. Rather than only studying concepts, I focus on applying them by creating practical websites, applications, and interactive experiences that help me improve my skills and understand modern development practices.
 
-## 🛠️ Languages & Tools
+I have experience working with HTML, CSS, JavaScript, and Python, and I enjoy building responsive, user-friendly web applications. From simple layouts and landing pages to more advanced projects involving APIs, dynamic content, and interactive features, I constantly challenge myself to learn new technologies and improve the quality of my work.
 
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /></p>
+One of my major learning initiatives is Code Yatra, a structured collection of projects that documents my growth as a developer. Through this journey, I have built multiple projects ranging from beginner-level fundamentals to more advanced applications, helping me strengthen my problem-solving abilities, coding standards, and development workflow.
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /></p>
+I believe that the best way to learn programming is by building. Every project teaches something new—whether it is designing better user interfaces, writing cleaner code, optimizing performance, or understanding how different technologies work together. My goal is to continue expanding my knowledge, contributing to meaningful projects, and creating solutions that are both functional and enjoyable to use.
 
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /></p>
+When I am not coding, I spend time exploring new development tools, learning modern web technologies, experimenting with creative ideas, and finding better ways to turn concepts into reality. I am always eager to learn, collaborate, and take on new challenges that help me grow as a developer.
 
-<p align="center">
-  <a href="https://github.com/yesap4">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=yesap4&langs_count=8&layout=compact&theme=merko&border_radius=10" alt="Top Languages" />
-  </a>
+* 🌍  I'm based in India
+* ✉️  You can contact me at [yes4ap@gmail.com](mailto:yes4ap@gmail.com)
+* 🧠  I'm currently learning React Js And Tailwind CSS
+* 👥  I'm looking to collaborate on Frontend development projects and Python applications
+* 💬  Ask me about Logic.exe starts working at 3 AM.
+
+<p align="left">
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" alt="React" title="React" width="36" height="36" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" alt="TailwindCSS" title="TailwindCSS" width="36" height="36" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" /></a>
 </p>
 
-## 🔗 Connect with Me
-<p align="center"> <a href="https://www.youtube.com/@cc_cat_codes" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Youtube.svg" alt="Youtube" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:yesap4@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+### Socials
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
-</p>
+<p align="left"> <a href="https://www.github.com/yesap4" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.youtube.com/@cc_cat_codes_official" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" width="32" height="32" alt="YouTube" title="YouTube" /> </picture> </a></p>
+### Badges
 
-<p align="center"><a href="https://www.buymeacoffee.com/chamidudili" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a></p>
+<b>Top Repositories</b>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Bottom Line" width="100%" />
-</div>
+<div width="100%" align="center"><a href="https://github.com/yesap4/The-Pet-Furniture-Co." align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=yesap4&repo=The-Pet-Furniture-Co.&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=7f1d1d&hide_border=true&locale=en" /></a><a href="https://github.com/yesap4/JS-Minor-Projects " align="right"><img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=yesap4&repo=JS-Minor-Projects &title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=7f1d1d&hide_border=true&locale=en" /></a></div><br /><br /><br /><br /><br /><br /><br />
