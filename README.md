@@ -1,4 +1,3 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Anant%20Prakash&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Frontend%20Web%20Developer%20%26%20Coding%20Content%20Creator&descSize=18&descAlignY=55&textBg=false"/>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=A%20Focused%20Idiot%20Achieves%20More%20Than%20A%20Distracted%20Genius" alt="Typing introduction" />
