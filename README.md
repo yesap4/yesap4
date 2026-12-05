@@ -90,14 +90,6 @@ I believe in **learning by building**. Every project is an opportunity to experi
 
 ## 🚀 Projects & Experiments
 
-### 🎮 Paradise — Open-World 3D Game
-
-An indie 3D open-world action-adventure game project inspired by games like GTA V.
-
-- Built using Unity and C#.
-- Experimenting with terrain sculpting and city environments.
-- Developing first-person and third-person character systems.
-- Exploring 3D assets, animations and gameplay mechanics.
 
 ### 🤖 CatCodeDidi — AI Assistant
 
