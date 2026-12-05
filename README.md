@@ -1,7 +1,7 @@
 
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3500&pause=1000&color=00FF41&center=true&vCenter=true&width=1100&lines=Frontend+Developer+%7C+Programmer+%7C+Creator;Exploring+AI%2C+Game+Development+%26+3D;Building+Ideas+Into+Reality;Stop+Learning%2C+Start+Building;A+Focused+Idiot+Achieves+More+Than+A+Distracted+Genius;Minecraft+Player+%7C+Builder+%26+Explorer" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=1000&color=00FF41&center=true&vCenter=true&width=1100&lines=Frontend+Developer+%7C+Programmer+%7C+Creator;Exploring+AI%2C+Game+Development+%26+3D;Building+Ideas+Into+Reality;Stop+Learning%2C+Start+Building;A+Focused+Idiot+Achieves+More+Than+A+Distracted+Genius;Minecraft+Player+%7C+Builder+%26+Explorer" alt="Typing introduction" />
 </p>
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=yesap4&label=Profile%20Views&color=00FFFF&style=flat-square" alt="Profile views" />
