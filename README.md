@@ -1,58 +1,183 @@
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=A%20Focused%20Idiot%20Achieves%20More%20Than%20A%20Distracted%20Genius" alt="Typing introduction" />
-</p>
 
-<p align="center">
-  <a href="https://komarev.com/ghpvc/?username=yesap4">
-    <img src="https://komarev.com/ghpvc/?username=yesap4&label=Profile%20views&color=00FFFF&style=flat-square" alt="yesap4's profile views" />
-  </a>
-</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=1000&color=00FF41&center=true&vCenter=true&width=750&lines=Frontend+Developer+%7C+Programmer+%7C+Creator;Exploring+AI%2C+Game+Development+%26+3D;Building+Ideas+Into+Reality](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=20\&duration=3500\&pause=1000\&color=00FF41\&center=true\&vCenter=true\&width=750\&lines=Frontend+Developer+%7C+Programmer+%7C+Creator;Exploring+AI%2C+Game+Development+%26+3D;Building+Ideas+Into+Reality)" alt="Typing introduction" /> \</p>
 
-<img src="https://i.pinimg.com/originals/22/16/5b/22165b850f5da24a7c5114fa99e411b2.gif" alt="Banner" width="100%" />
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=yesap4&label=Profile%20Views&color=00FFFF&style=flat-square](https://komarev.com/ghpvc/?username=yesap4\&label=Profile%20Views\&color=00FFFF\&style=flat-square)" alt="Profile views" /> \</p>
 
-## 📌 About Me
-- 🎨 I create **modern, clean UI web projects** using HTML, CSS & Python
-- 📚 I believe in **learning by building real-world projects**
-- 🎥 I share coding content on my YouTube channel **Cat Codes**
-- 💡 Focused on **clean design, simplicity, and user experience**
-- 🔥 Always exploring new ways to make coding **fun & practical**
+\<img src="[https://i.pinimg.com/originals/22/16/5b/22165b850f5da24a7c5114fa99e411b2.gif](https://i.pinimg.com/originals/22/16/5b/22165b850f5da24a7c5114fa99e411b2.gif)" alt="Banner" width="100%" />
 
+# 👋 Hey, I'm Anant Prakash!
+
+### Student Developer | Frontend Developer | Game Development & 3D Enthusiast
+
+I'm a student and self-driven developer from India who enjoys building things with technology and exploring different areas of development.
+
+My primary interest is **Web Development**, where I work with HTML, CSS, JavaScript and React.js to create modern, responsive and interactive web applications.
+
+Beyond web development, I'm also interested in artificial intelligence, game development, 3D modeling and creative technologies. I enjoy experimenting with different tools, solving technical problems and turning ideas into practical projects.
+
+I believe in **learning by building**. Every project is an opportunity to experiment, improve my skills and discover something new.
+
+- 🌐 Building websites and interactive applications using HTML, CSS, JavaScript and React.js.
+- 💻 Exploring programming with Python and C#.
+- 🎮 Experimenting with Unity and developing my own 3D game project.
+- 🧊 Learning 3D modeling, architectural design and environment creation with Blender.
+- 🤖 Building AI-powered applications and experimenting with voice assistants.
+- 🎥 Creating coding tutorials and sharing my learning journey through **Cat Codes**.
+- ⚙️ Interested in technology, PC optimization and troubleshooting.
+- 🌍 Based in India.
+- ✉️ Contact: [yes4ap@gmail.com](mailto\:yes4ap@gmail.com)
+
+---
 
 ## 🧠 My Focus Areas
-- 💻 Frontend Development
-- 🎨 UI/UX Design
-- 🚀 Project-Based Learning
-- 🎥 Coding Content Creation
-- ⚡ Interactive Web Projects
-- 🧠 Clean Code & Creative Thinking
 
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Anant Prakash
-======================================================================================================================================
+- 🌐 **Frontend Development** — Responsive websites, modern interfaces and interactive web applications.
+- 💻 **Programming** — JavaScript, Python and C#.
+- 🤖 **AI Development** — AI integrations, APIs and voice-based assistants.
+- 🎮 **Game Development** — 3D environments, gameplay mechanics and character systems.
+- 🧊 **3D Modeling** — Blender, architectural modeling and 3D assets.
+- 🎨 **UI/UX Design** — Clean layouts, visual consistency and user experience.
+- 🎥 **Content Creation** — Coding tutorials, YouTube Shorts and video editing.
+- ⚙️ **Technology & Systems** — PC troubleshooting and performance optimization.
 
-Student Web Developer
----------------------
+---
 
-Passionate Web Developer and Programmer who enjoys turning ideas into real-world projects through code. My journey in technology is driven by curiosity, continuous learning, and hands-on project building. Rather than only studying concepts, I focus on applying them by creating practical websites, applications, and interactive experiences that help me improve my skills and understand modern development practices.
+## 🛠️ Tech Stack & Technologies
 
-I have experience working with HTML, CSS, JavaScript, and Python, and I enjoy building responsive, user-friendly web applications. From simple layouts and landing pages to more advanced projects involving APIs, dynamic content, and interactive features, I constantly challenge myself to learn new technologies and improve the quality of my work.
+### 🌐 Frontend Development
 
-One of my major learning initiatives is Code Yatra, a structured collection of projects that documents my growth as a developer. Through this journey, I have built multiple projects ranging from beginner-level fundamentals to more advanced applications, helping me strengthen my problem-solving abilities, coding standards, and development workflow.
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite](https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite)" alt="HTML, CSS, JavaScript, React, Tailwind CSS and Vite" /> \</p>
 
-I believe that the best way to learn programming is by building. Every project teaches something new—whether it is designing better user interfaces, writing cleaner code, optimizing performance, or understanding how different technologies work together. My goal is to continue expanding my knowledge, contributing to meaningful projects, and creating solutions that are both functional and enjoyable to use.
+### 💻 Programming Languages
 
-When I am not coding, I spend time exploring new development tools, learning modern web technologies, experimenting with creative ideas, and finding better ways to turn concepts into reality. I am always eager to learn, collaborate, and take on new challenges that help me grow as a developer.
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,cs](https://skillicons.dev/icons?i=python,cs)" alt="Python and C Sharp" /> \</p>
 
-* 🌍  I'm based in India
-* ✉️  You can contact me at [yes4ap@gmail.com](mailto:yes4ap@gmail.com)
-* 🧠  I'm currently learning React Js And Tailwind CSS
-* 👥  I'm looking to collaborate on Frontend development projects and Python applications
-* 🤔  Logic.exe starts working at 4 AM.
+### 🎮 Game Development & 3D Modeling
 
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" alt="React" title="React" width="36" height="36" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" alt="TailwindCSS" title="TailwindCSS" width="36" height="36" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" /></a>
-</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=unity,blender](https://skillicons.dev/icons?i=unity,blender)" alt="Unity and Blender" /> \</p>
 
-### Socials
+### 🤖 AI & APIs
 
-<p align="left"> <a href="https://www.github.com/yesap4" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.youtube.com/@cc_cat_codes_official" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" width="32" height="32" alt="YouTube" title="YouTube" /> </picture> </a></p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=googleai,nodejs](https://skillicons.dev/icons?i=googleai,nodejs)" alt="Google AI and Node.js" /> \</p>
+
+### 🔧 Developer Tools
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=vscode,visualstudio,git,github,powershell,obsidian](https://skillicons.dev/icons?i=vscode,visualstudio,git,github,powershell,obsidian)" alt="VS Code, Visual Studio, Git, GitHub, PowerShell and Obsidian" />
+\</p>
+
+### 🎬 Content Creation & Editing
+
+\<p align="left">
+&#x20; \<img src="[https://img.shields.io/badge/OBS%20Studio-302E31?style=for-the-badge&logo=obsstudio&logoColor=white](https://img.shields.io/badge/OBS%20Studio-302E31?style=for-the-badge\&logo=obsstudio\&logoColor=white)" alt="OBS Studio" />
+&#x20; \<img src="[https://img.shields.io/badge/DaVinci%20Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white](https://img.shields.io/badge/DaVinci%20Resolve-233A51?style=for-the-badge\&logo=davinciresolve\&logoColor=white)" alt="DaVinci Resolve" />
+&#x20; \<img src="[https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge\&logo=canva\&logoColor=white)" alt="Canva" />
+\</p>
+
+---
+
+## 🚀 Projects & Experiments
+
+### 🎮 Paradise — Open-World 3D Game
+
+An indie 3D open-world action-adventure game project inspired by games like GTA V.
+
+- Built using Unity and C#.
+- Experimenting with terrain sculpting and city environments.
+- Developing first-person and third-person character systems.
+- Exploring 3D assets, animations and gameplay mechanics.
+
+### 🤖 CatCodeDidi — AI Assistant
+
+An experimental AI-powered assistant featuring conversational AI and voice interaction.
+
+- Developed using Python.
+- Gemini API integration.
+- Speech recognition and text-to-speech experiments.
+- Voice-based interaction and assistant functionality.
+
+### 🐾 Pet Furniture Website
+
+A frontend web development project focused on building a modern, responsive website.
+
+- Developed using frontend technologies.
+- Focused on UI design and user experience.
+- Deployed using Vercel.
+
+### 🌦️ Web Applications & Interactive Projects
+
+Various projects built while exploring web development, JavaScript and APIs.
+
+- Weather application using a weather API.
+- Interactive browser games.
+- Dynamic web applications.
+- Frontend experiments and UI projects.
+
+---
+
+## 🎥 Content Creation — Cat Codes
+
+I also create coding-related content through my YouTube channel **Cat Codes**.
+
+My interests include:
+
+- Programming and web development tutorials.
+- Short-form coding content and YouTube Shorts.
+- Recording with OBS Studio.
+- Video editing using DaVinci Resolve.
+- Creating thumbnails and graphics using Canva.
+
+\<p align="left">
+&#x20; \<a href="[https://www.youtube.com/@cc_cat_codes_official](https://www.youtube.com/@cc_cat_codes_official)">
+&#x20;   \<img src="[https://img.shields.io/badge/Visit%20My%20Channel-Cat%20Codes-FF0000?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/Visit%20My%20Channel-Cat%20Codes-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)" alt="Cat Codes YouTube channel" />
+&#x20; \</a>
+\</p>
+
+---
+
+## 🎯 Beyond Coding
+
+When I'm not building projects, I enjoy:
+
+- 🎮 Playing open-world and story-driven games.
+- 🧊 Experimenting with 3D modeling and architectural designs.
+- 🌍 Exploring how games and interactive environments are created.
+- ⚙️ Troubleshooting PC hardware and software.
+- 🧪 Experimenting with new technologies and development tools.
+- 🎬 Learning new ways to create better videos and visual content.
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=yesap4&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=yesap4\&show_icons=true\&theme=github_dark\&hide_border=true)" height="165" alt="GitHub statistics" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=yesap4&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=yesap4\&layout=compact\&theme=github_dark\&hide_border=true)" height="165" alt="Top languages" /> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=yesap4&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=yesap4\&theme=github-dark-blue\&hide_border=true)" alt="GitHub contribution streak" /> \</p>
+
+---
+
+## 🌐 Connect With Me
+
+\<p align="left">
+&#x20; \<a href="[https://github.com/yesap4](https://github.com/yesap4)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.youtube.com/@cc_cat_codes_official](https://www.youtube.com/@cc_cat_codes_official)">
+&#x20;   \<img src="[https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)" alt="YouTube" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:yes4ap\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>"A Focused Idiot Achieves More Than A Distracted Genius."\</i>
+\</p>
+
+\<p align="center">
+&#x20; Thanks for visiting my profile! Keep building, keep experimenting. 🚀
+\</p>
+
